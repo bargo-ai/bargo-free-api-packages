@@ -1,0 +1,43 @@
+{
+  "name": "@bargo-ai/congress",
+  "version": "0.1.0",
+  "description": "Official JavaScript client for the Bargo Congress Trades API.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bargo",
+    "congress",
+    "stocks",
+    "trades",
+    "stock-act",
+    "api"
+  ],
+  "homepage": "https://www.bargo.ai/free-apis/congress",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bargo-ai/bargo-free-api-packages.git",
+    "directory": "packages/npm"
+  },
+  "license": "MIT"
+}

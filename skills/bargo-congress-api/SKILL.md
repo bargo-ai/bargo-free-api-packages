@@ -21,6 +21,7 @@ Prefer the simplest method that fits the user's environment:
 
 Canonical resources:
 
+- Bargo homepage: `https://www.bargo.ai`
 - Documentation: `https://www.bargo.ai/free-apis/congress`
 - REST base: `https://www.bargo.ai/free-apis/congress/v1`
 - OpenAPI: `https://www.bargo.ai/free-apis/congress/openapi.json`

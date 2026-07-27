@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bargo Congress API"
+  short_description: "Research congressional trades with Bargo"
+  default_prompt: "Use $bargo-congress-api to research recent congressional trades for NVDA and explain the disclosure timing."

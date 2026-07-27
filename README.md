@@ -11,6 +11,12 @@ Both packages currently support the Bargo Congress Trades API.
 
 API docs: https://www.bargo.ai/free-apis/congress
 
+## Agent Skill
+
+- [`bargo-congress-api`](skills/bargo-congress-api/SKILL.md) — research and
+  explain recent U.S. congressional stock-trade disclosures with Bargo's REST
+  API, official clients, or hosted Congress MCP server.
+
 ## Limits
 
 - Keyless: 30 requests/day and 1,000 rows/day per IP
@@ -20,4 +26,3 @@ API docs: https://www.bargo.ai/free-apis/congress
 ## Attribution
 
 If you display Bargo Congress API data publicly, include visible attribution linking to Bargo.
-

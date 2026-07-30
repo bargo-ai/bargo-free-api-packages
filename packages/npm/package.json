@@ -1,7 +1,7 @@
 {
   "name": "@bargo-ai/congress",
   "version": "0.1.0",
-  "description": "Official JavaScript client for the Bargo Congress Trades API.",
+  "description": "Official JavaScript and TypeScript client for the Bargo Congress Trades API: https://www.bargo.ai/free-apis/congress",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",

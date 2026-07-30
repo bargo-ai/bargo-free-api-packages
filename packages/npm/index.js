@@ -1,3 +1,5 @@
+/* @ts-self-types="./index.d.ts" */
+
 const DEFAULT_BASE_URL = "https://www.bargo.ai/free-apis/congress/v1";
 
 export class BargoCongressError extends Error {
@@ -128,4 +130,3 @@ async function parseJsonOrText(response) {
 }
 
 export default BargoCongressClient;
-

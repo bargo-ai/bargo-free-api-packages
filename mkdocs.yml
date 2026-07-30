@@ -1,0 +1,21 @@
+site_name: Bargo Congress API Clients
+site_description: Official Python and JavaScript clients for the Bargo Congress Trades API
+site_url: https://bargo-congress.readthedocs.io/
+repo_url: https://github.com/bargo-ai/bargo-free-api-packages
+repo_name: bargo-ai/bargo-free-api-packages
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+
+nav:
+  - Overview: index.md
+  - Python client: python.md
+  - JavaScript and TypeScript: javascript.md
+  - MCP server: mcp.md
+  - Data provenance and terms: provenance.md
+
+markdown_extensions:
+  - admonition
+  - fenced_code
+  - tables

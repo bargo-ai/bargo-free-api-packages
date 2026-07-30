@@ -1,0 +1,15 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@bargo-ai/congress",
+  "version": "0.1.0",
+  "exports": "./index.js",
+  "publish": {
+    "include": [
+      "index.js",
+      "index.d.ts",
+      "README.md",
+      "LICENSE",
+      "package.json"
+    ]
+  }
+}

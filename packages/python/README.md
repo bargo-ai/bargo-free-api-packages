@@ -45,9 +45,12 @@ Aliases are also available: `get_trades`, `get_ticker_trades`, `get_members`, `g
 
 ## Limits
 
-- Keyless: 30 requests/day and 1,000 rows/day per IP
-- Free API key: 1,000 requests/day and 25,000 rows/day
+- Keyless: 30 requests/day and 100 rows/day per IP
+- Free API key: 100 requests/day and 1,000 rows/day
 - Page size: up to 100 rows keyless, up to 250 rows with a key
+
+Quotas are reported per response in the `X-RateLimit-*` headers. Treat those as
+authoritative.
 
 ## Attribution
 

@@ -98,7 +98,8 @@ official filing portal, and price-performance fields where available.
 
 A hosted Congress MCP server is available at
 `https://www.bargo.ai/free-apis/congress/mcp`, authenticated with an `X-Api-Key`
-header. See [`docs/mcp.md`](docs/mcp.md).
+header. A dependency-free local stdio server is also included in
+[`mcp-server`](mcp-server). See [`docs/mcp.md`](docs/mcp.md) for both options.
 
 ## Limits
 
